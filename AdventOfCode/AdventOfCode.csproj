@@ -7,6 +7,8 @@
     <Nullable>enable</Nullable>
     <!-- Culture-independent number formatting/parsing (no decimal commas or Unicode minus signs in answers). -->
     <InvariantGlobalization>true</InvariantGlobalization>
+    <!-- Integer overflow throws OverflowException instead of silently wrapping into a wrong answer. -->
+    <CheckForOverflowUnderflow>true</CheckForOverflowUnderflow>
   </PropertyGroup>
 
   <ItemGroup>
